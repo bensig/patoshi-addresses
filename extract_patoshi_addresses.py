@@ -6,7 +6,7 @@ This script extracts Bitcoin addresses and public keys from blocks suspected to 
 mined by Satoshi Nakamoto using the "Patoshi" pattern analysis.
 
 Credits:
-- Sergio Demian Lerner (@SDLerner): Original Patoshi pattern discovery
+- Sergio Demian Lerner (@SergioDemianLerner): Original Patoshi pattern discovery
 - Jameson Lopp (@jlopp): Comprehensive Patoshi blocks dataset
 
 Usage:
@@ -110,7 +110,7 @@ def main():
     blocks_to_process = [b for b in PATOSHI_BLOCKS if b >= args.start_block]
     
     print(f"Patoshi Address Extractor", file=sys.stderr)
-    print(f"Credits: Sergio Lerner (@SDLerner) & Jameson Lopp (@jlopp)", file=sys.stderr)
+    print(f"Credits: Sergio Lerner (@SergioDemianLerner) & Jameson Lopp (@jlopp)", file=sys.stderr)
     print(f"Processing {len(blocks_to_process)} blocks starting from block {args.start_block}", file=sys.stderr)
     
     with open(args.output, 'w') as f:
